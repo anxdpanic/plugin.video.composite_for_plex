@@ -46,7 +46,7 @@
         <platform>all</platform>
         <license>GPL-2.0-or-later</license>
         <source>https://github.com/anxdpanic/plugin.video.composite_for_plex</source>
-        <forum>https://composite.panicked.xyz/forum</forum>
+        <forum>https://forum.kodi.tv/showthread.php?tid=351179</forum>
         <reuselanguageinvoker>true</reuselanguageinvoker>
         <description lang="bs_BA">Pregledajte i reproducirajte video, muzičke i foto medijske datoteke kojima upravlja Plex Media Server.[CR][CR]Fork PleXBMC-a od Hippojaya</description>
         <description lang="cs_CZ">Procházejte a přehrávejte mediální soubory s videi, hudbou a fotografiemi spravované službou Plex Media Server.[CR][CR]Fork doplňku PleXBMC od Hippojaye</description>
